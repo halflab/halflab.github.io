@@ -65,6 +65,51 @@
 
 publications:
 
+  - title: "Neuroimaging correlates across brain disorders in a large, demographically diverse, real-world clinical cohort"
+    authors: 'Belessiotis-Richards C, Islam S, **Váša F**, Stewart R, Livingston G, Leech R\*, Venkataraman AV\*'
+    authors_full: "Belessiotis-Richards C, Islam S, **Váša F**, Stewart R, Livingston G, Leech R, Venkataraman AV"
+    year: 2026
+    tags: [hf]
+    venue: "Nature Progress Brain Health"
+    details: "1(1), 6"
+    url: https://www.nature.com/articles/s44559-026-00002-y
+    preprint: 
+    pdf: 
+    code: 
+    data: 
+    note: 
+    selected:
+
+  - title: "Morphometric Brain Networks at Ultra-Low Field: A First Assessment of Feasibility and Reliability"
+    authors: '**Karoui H**, Bourke NJ, Cole JH, Yeow RW, Dick F, Razin R, Thomas DL, Schröder KWR, Cash DM, Bocchetta M, Williams SCR\*, **Váša F**\*'
+    authors_full: "**Karoui H**, Bourke NJ, Cole JH, Yeow RW, Dick F, Razin R, Thomas DL, Schröder KWR, Cash DM, Bocchetta M, Williams SCR, **Váša F**"
+    year: 2026
+    tags: [hf, lf, bn]
+    venue: "medRxiv"
+    details: "2026–10"
+    url: https://doi.org/10.64898/2026.10.17.26365791
+    preprint: 
+    pdf: 
+    code: 
+    data: 
+    note: 
+    selected:
+
+  - title: "Deep learning super-resolution of paediatric ultra-low-field MRI without paired high-field scans"
+    authors: '**Briski U**, Bourke NJ, **Karoui H**, Donald KA, Bradford LE, Williams SR, Zieff MR, Parkar S, Kaleem S, Osmani S, Deoni SCL, [...], Moran RJ, **Baljer L**\*, **Váša F**\*'
+    authors_full: "**Briski U**, Bourke NJ, **Karoui H**, Donald KA, Bradford LE, Williams SR, Zieff MR, Parkar S, Kaleem S, Osmani S, Deoni SCL, Williams SCR, Khula South Africa Study Team, Moran RJ, **Baljer L**, **Váša F**"
+    year: 2026
+    tags: [lf, nn]
+    venue: "Scientific Reports"
+    details: "16(1), 29460"
+    url: https://www.nature.com/articles/s41598-026-63077-y
+    preprint: https://doi.org/10.1101/2024.11.29.625898
+    pdf: 
+    code: 
+    data: 
+    note: 
+    selected:
+
   - title: "Brain-age in ultra-low-field MRI: how well does it work?"
     authors: 'Biondo F, Bennallick C, Martin SA, Puglisi L, Booth TC, Wood DA, Iglesias JE, **Váša F**\*, Cole JH\*'
     authors_full: "Biondo F, Bennallick C, Martin SA, Puglisi L, Booth TC, Wood DA, Iglesias JE, **Váša F**, Cole JH"
@@ -313,21 +358,6 @@ publications:
     venue: "Proceedings of the National Academy of Sciences"
     details: "121(33), e2314074121"
     url: https://www.pnas.org/doi/10.1073/pnas.2314074121
-    preprint: 
-    pdf: 
-    code: 
-    data: 
-    note: 
-    selected:
-
-  - title: "Deep learning super-resolution of paediatric ultra-low-field MRI without paired high-field scans"
-    authors: '**Briski U**, Bourke NJ, **Karoui H**, Donald KA, Bradford LE, Williams SR, Zieff MR, Parkar S, Kaleem S, Osmani S, Deoni SC, [...], Moran RJ, **Baljer L**\*, **Váša F**\*'
-    authors_full: "**Briski U**, Bourke NJ, **Karoui H**, Donald KA, Bradford LE, Williams SR, Zieff MR, Parkar S, Kaleem S, Osmani S, Deoni SC, Williams SC, Team KSAS, Moran RJ, **Baljer L**, **Váša F**"
-    year: 2024
-    tags: [lf, nn]
-    venue: "bioRxiv"
-    details: "2024–11"
-    url: https://doi.org/10.1101/2024.11.29.625898
     preprint: 
     pdf: 
     code: 
